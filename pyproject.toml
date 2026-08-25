@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mujoco_mpc"
+version = "0.0.1"
+authors = [
+    { name="Peter Antal", email="antalpeter@sztaki.hu" },
+]
+description = "Robust adaptive predictive control for hook-based aerial transportation between moving platforms"
+readme = "README.md"
+dependencies = [
+    "numpy",
+    "matplotlib",
+    "spatial-casadi",
+    "scipy",
+]
+
+[tool.setuptools]
+py-modules = []
+include-package-data = true
+packages = ["mujoco_mpc"]
+
+[tool.setuptools.package-data]
+aiml_virtual = ["resources/**/*"]
